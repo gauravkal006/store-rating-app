@@ -39,4 +39,4 @@ A full-stack web application that allows users to register, log in, browse regis
 Log in to MySQL and run the schema file to create the database and tables:
 
 ```bash
-mysql -u root -p < backend/schema.sql
+mysql -u root -p < backend/SQL_query.sql
