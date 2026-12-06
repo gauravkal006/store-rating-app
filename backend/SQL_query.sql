@@ -32,3 +32,6 @@ CREATE TABLE ratings (
   FOREIGN KEY (storeId) REFERENCES stores(id) ON DELETE CASCADE
 );
 
+
+select * from users;
+
